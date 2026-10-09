@@ -1,0 +1,76 @@
+body {
+}
+
+.top .title{
+    color:white;
+    text-align: center;
+    font-size: 40px;
+    padding-top:120px;
+    font-family: Graphik Web, Graphik, sans-serif;
+    font-weight: 600;
+    letter-spacing: .2px;
+    line-height: 1.16;
+    text-align: center;
+}
+
+.top {
+    background-image: url(huluwelcome.jpg);
+    color:white;
+    
+
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+}
+
+.bottom {
+    background-color: black;
+    height:100vh;
+}
+
+.logo {
+    position: fixed; /* positions freely inside .top */
+    top: 20px;          /* distance from top */
+    left: 80%;         /* distance from left */
+    border-radius: 12px;
+}
+
+.bundle {
+    transition: transform 0.2s ease;
+}
+
+.bundle:hover{
+    transform: scale(1.05);
+}
+
+.bundlecontainer{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    left: 31%;
+    
+    
+}
+
+.bundlecaption {
+    font-size:20px;
+    font-weight: 300;
+}
+
+.bottom h1 {
+    position:relative;
+    top:25%;
+    color:white;
+    text-align: center;
+
+
+}
+
+.bottom img {
+    position: relative;
+    top:25%;
+    left:40%;
+}
